@@ -1,0 +1,149 @@
+body{
+    margin: 0;
+    background-image: url("bg2.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+ .home{
+    text-decoration: none;
+    color: rgb(0, 247, 255);
+    font-size: 20px;
+    margin-right: 30px;
+    
+
+}
+
+.navbar{ 
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: rgb(21, 8, 78);
+    border-bottom: 2px solid rgb(0, 247, 255);
+}
+
+.logo{
+    height: 50px;
+    width: 50px;
+    margin-right: auto;
+    border-radius: 50%;
+
+}
+
+
+#main-container{
+    display: flex;
+    flex-wrap: wrap;
+    height: auto;
+   
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    margin-top: 20px;
+    gap: 50px;
+    padding: auto;
+}
+#wlcm-txt{
+
+    
+    
+    color: rgb(255, 255, 255);
+    font-size: 8em;
+   
+    width: 40%;
+    text-shadow: 3px 3px 0px black;
+}
+#signin{
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    backdrop-filter: blur(10px);
+    border-radius: 40px;
+    height: auto;
+    width: auto;
+    border: 3px solid rgb(85, 154, 160);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    text-align: center;
+    padding: 20px;
+}
+    
+  
+
+form h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 24px;
+    color: rgb(0, 247, 255);
+    text-decoration: underline rgb(255, 255, 255);
+  text-shadow: 0px 0px 10px black;
+}
+
+label {
+  margin-top: 10px;
+  display: block;
+  font-weight: bold;
+}
+
+input[type=text], input[type=password] {
+    background-color: lightblue;
+  width: 100%;
+  padding: 10px 8px;
+  margin: 8px 0 16px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  box-sizing: border-box;
+}
+
+button {
+  width: 100%;
+  background-color: rgb(0, 247, 255);
+  color: darkblue;
+  padding: 12px 0;
+  margin: 10px 0;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: rgb(34, 177, 182);
+}
+
+.psw {
+  
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.n{
+    
+   display: block;
+    font-size: 14px;
+    margin-top:10px;
+    
+}
+
+
+
+input[type=checkbox] {
+  margin-right: 8px;
+}
+.unm{
+    
+    color: rgb(0, 247, 255);
+}
+
+a{
+    text-decoration: none;
+    color:lightblue;
+    
+}
+
+
+
